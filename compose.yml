@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   devopsdb:
-    image: VinathiReddys/flm-oct:db
+    image: vinnu29/flm-oct:db
     ports:
       - "3306:3306"
     deploy:
@@ -11,7 +11,7 @@ services:
       - mynetwork
 
   application:
-    image: VinathiReddys/flm-oct:javaapp
+    image: vinnu29/flm-oct:javaapp
     ports:
       - "1111:8080"
     deploy:
